@@ -7,9 +7,15 @@ const Navbar = () => {
       <Container>
         <div className="flex items-center justify-between h-20">
           <Link to="/">
-            <h1 className="text-white text-2xl font-bold">
-              TS Group
-            </h1>
+            <div>
+  <h2 className="text-white text-xl font-extrabold">
+    Arsalan Siddique
+  </h2>
+
+  <p className="text-xs text-violet-500">
+    Creative Designer
+  </p>
+</div>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 text-slate-300">

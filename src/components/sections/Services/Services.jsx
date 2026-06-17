@@ -1,12 +1,21 @@
 import Container from "../../ui/Container";
 
 const services = [
-  "Logo Design",
-  "Brand Identity",
-  "Packaging Design",
-  "Advertising Design",
-  "Social Media Design",
-  "Print Design",
+  {
+    title: "Logo Design",
+    desc: "Strategic logo systems for brands.",
+    icon: "🎨",
+  },
+  {
+    title: "Brand Identity",
+    desc: "Complete visual identity systems.",
+    icon: "🚀",
+  },
+  {
+    title: "Packaging Design",
+    desc: "Packaging that drives sales.",
+    icon: "📦",
+  },
 ];
 
 const Services = () => {
@@ -21,14 +30,25 @@ const Services = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
           {services.map((service) => (
-            <div
-              key={service}
-              className="p-8 border border-slate-800 rounded-3xl hover:border-violet-500 transition-all"
-            >
-              <h3 className="text-white text-xl font-semibold">
-                {service}
-              </h3>
-            </div>
+            <div className="group border border-slate-700 rounded-3xl p-8 hover:border-violet-500 transition-all">
+
+  <div className="text-4xl mb-6">
+    {service.icon}
+  </div>
+
+  <h3 className="text-2xl font-bold text-white">
+    {service.title}
+  </h3>
+
+  <p className="text-slate-400 mt-4">
+    {service.desc}
+  </p>
+
+  <span className="text-violet-500 mt-6 block">
+    Learn More →
+  </span>
+
+</div>
           ))}
 
         </div>

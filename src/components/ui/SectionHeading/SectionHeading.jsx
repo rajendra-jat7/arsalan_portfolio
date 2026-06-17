@@ -1,9 +1,12 @@
+import FadeUp from "../../ui/FadeUp";
+
 const SectionHeading = ({
   subtitle,
   title,
   description,
 }) => {
   return (
+    <FadeUp>
     <div className="text-center max-w-3xl mx-auto mb-16">
       <span className="text-violet-500 font-medium">
         {subtitle}
@@ -19,6 +22,7 @@ const SectionHeading = ({
         </p>
       )}
     </div>
+    </FadeUp>
   );
 };
 

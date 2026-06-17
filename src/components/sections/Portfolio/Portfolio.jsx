@@ -2,7 +2,7 @@ import Container from "../../ui/Container";
 
 import project1 from "../../../assets/images/telephone-point.jpeg";
 import project2 from "../../../assets/images/kuality.jpeg";
-import project3 from "../../../assets/images/spinoscopy.jpeg";
+import project3 from "../../../assets/images/kapoor.jpeg";
 
 const projects = [
   {
@@ -31,22 +31,26 @@ const Portfolio = () => {
         <div className="grid lg:grid-cols-3 gap-8">
 
           {projects.map((project) => (
-            <div
-              key={project.title}
-              className="overflow-hidden rounded-3xl border border-slate-800"
-            >
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-[350px] object-cover"
-              />
+            <div className="group overflow-hidden rounded-3xl">
 
-              <div className="p-6">
-                <h3 className="text-white text-xl">
-                  {project.title}
-                </h3>
-              </div>
-            </div>
+  <div className="relative">
+
+    <img
+      src={project.image}
+      className="group-hover:scale-110 transition duration-700"
+    />
+
+    <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition">
+
+      <button>
+        View Project
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
           ))}
 
         </div>
